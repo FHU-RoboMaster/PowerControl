@@ -3,7 +3,7 @@
 /* === MODULE MANIFEST V2 ===
 module_description: 底盘功率控制模块：按功率上限重新分配各电机的输出电流，支持全向轮、麦轮与舵轮底盘 / Chassis power control Module that redistributes the motor output currents under a power limit, for omni-wheel, mecanum and steering-wheel chassis
 depends:
-- id: xiaoshuaijie/SuperPower
+- id: FHU-RoboMaster/SuperPower
   ref: same-or-dev
 === END MANIFEST === */
 // clang-format on

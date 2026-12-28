@@ -80,13 +80,13 @@ Configuration parameters:
 
 ## 4. 配置示例 / Configuration Example
 
-`xrobot instance add QDU-Robomaster/PowerControl` 写入的实例，`super_power` 填写为 `QDU-Robomaster/SuperPower` 实例的 id，该实例在 `modules:` 中排在本实例之前。PowerControl 实例通常再作为依赖传给底盘模块，例如 `QDU-Robomaster/Chassis`：
+`xrobot instance add FHU-RoboMaster/PowerControl` 写入的实例，`super_power` 填写为 `FHU-RoboMaster/SuperPower` 实例的 id，该实例在 `modules:` 中排在本实例之前。PowerControl 实例通常再作为依赖传给底盘模块，例如 `FHU-RoboMaster/Chassis`：
 
-An instance written by `xrobot instance add QDU-Robomaster/PowerControl`, with `super_power` set to the id of the `QDU-Robomaster/SuperPower` instance, which is listed before this instance in `modules:`. The PowerControl instance is usually passed on as a dependency to a chassis Module, for example `QDU-Robomaster/Chassis`:
+An instance written by `xrobot instance add FHU-RoboMaster/PowerControl`, with `super_power` set to the id of the `FHU-RoboMaster/SuperPower` instance, which is listed before this instance in `modules:`. The PowerControl instance is usually passed on as a dependency to a chassis Module, for example `FHU-RoboMaster/Chassis`:
 
 ```yaml
 modules:
-  - module: QDU-Robomaster/PowerControl
+  - module: FHU-RoboMaster/PowerControl
     id: power_control
     args:
       - super_power: superpower
@@ -100,7 +100,7 @@ modules:
 
 依赖：
 
-- `QDU-Robomaster/SuperPower`：提供实测底盘功率和超级电容在线状态。
+- `FHU-RoboMaster/SuperPower`：提供实测底盘功率和超级电容在线状态。
 - Eigen（`Eigen/Core`，由 LibXR 自带）：`RLS.hpp` 中的递归最小二乘估计器。
 - LibXR。
 
@@ -108,7 +108,7 @@ modules:
 
 Dependencies:
 
-- `QDU-Robomaster/SuperPower`: provides the measured chassis power and the supercapacitor online state.
+- `FHU-RoboMaster/SuperPower`: provides the measured chassis power and the supercapacitor online state.
 - Eigen (`Eigen/Core`, shipped with LibXR): the recursive least squares estimator in `RLS.hpp`.
 - LibXR.
 
